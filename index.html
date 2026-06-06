@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="game-shell">
+    <section class="game-panel" aria-label="Tic Tac Toe game">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">Classic Strategy</p>
+          <h1>Tic Tac Toe</h1>
+        </div>
+        <button id="resetScores" class="ghost-button" type="button">Reset Scores</button>
+      </header>
+
+      <section class="controls" aria-label="Game controls">
+        <div class="mode-toggle" role="group" aria-label="Game mode">
+          <button id="pvpMode" class="active" type="button">2 Players</button>
+          <button id="cpuMode" type="button">Vs Computer</button>
+        </div>
+        <button id="newRound" class="primary-button" type="button">New Round</button>
+      </section>
+
+      <section class="scoreboard" aria-label="Scoreboard">
+        <article>
+          <span>Player X</span>
+          <strong id="xScore">0</strong>
+        </article>
+        <article>
+          <span>Draws</span>
+          <strong id="drawScore">0</strong>
+        </article>
+        <article>
+          <span id="oLabel">Player O</span>
+          <strong id="oScore">0</strong>
+        </article>
+      </section>
+
+      <p id="status" class="status" aria-live="polite">Player X's turn</p>
+
+      <div id="board" class="board" aria-label="Tic Tac Toe board">
+        <button class="cell" type="button" data-index="0" aria-label="Cell 1"></button>
+        <button class="cell" type="button" data-index="1" aria-label="Cell 2"></button>
+        <button class="cell" type="button" data-index="2" aria-label="Cell 3"></button>
+        <button class="cell" type="button" data-index="3" aria-label="Cell 4"></button>
+        <button class="cell" type="button" data-index="4" aria-label="Cell 5"></button>
+        <button class="cell" type="button" data-index="5" aria-label="Cell 6"></button>
+        <button class="cell" type="button" data-index="6" aria-label="Cell 7"></button>
+        <button class="cell" type="button" data-index="7" aria-label="Cell 8"></button>
+        <button class="cell" type="button" data-index="8" aria-label="Cell 9"></button>
+      </div>
+    </section>
+
+    <aside class="tips" aria-label="Game tips">
+      <h2>Game Notes</h2>
+      <ul>
+        <li>Get three marks in a row, column, or diagonal.</li>
+        <li>Computer mode uses smart blocking and winning moves.</li>
+        <li>Scores stay until you reset them.</li>
+      </ul>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
